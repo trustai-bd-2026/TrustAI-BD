@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
  <head>
@@ -8,6 +9,11 @@
   </title>
   <style>
    :root{--blue:#1a3a6b;--accent:#2563eb;--light:#e8f0fc;--background:#f5f8ff;--text:#334e73;--muted:#49658b;--border:#93aed3} *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Segoe UI',Arial,sans-serif;background:var(--background);color:var(--text)}nav{position:sticky;top:0;z-index:100;background:rgba(245,248,255,.96);border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;padding:16px 48px;gap:16px;flex-wrap:wrap}.nav-logo{font-size:1.3rem;font-weight:700;color:var(--blue);letter-spacing:1px}.nav-logo span,.footer-logo span{color:var(--accent)}.nav-links{display:flex;gap:24px;list-style:none;flex-wrap:wrap}.nav-links a{color:var(--text);text-decoration:none;font-size:.9rem}.nav-links a:hover{color:var(--accent)}.hero{min-height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 24px}.hero-badge{display:inline-block;background:var(--light);border:1px solid var(--border);color:var(--accent);font-size:.8rem;letter-spacing:2px;text-transform:uppercase;padding:6px 18px;border-radius:20px;margin-bottom:24px}.hero h1{font-size:clamp(1.8rem,4vw,3rem);font-weight:800;color:var(--blue);line-height:1.2;max-width:860px;margin:0 auto 16px}.hero h1 span{color:var(--accent)}.hero-sub{font-size:1.05rem;max-width:640px;margin:0 auto 12px;line-height:1.7}.hero-conf{font-size:.95rem;color:var(--accent);margin-bottom:30px;line-height:1.7}.hero-dates,.hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}.date-pill{border:1px solid var(--border);border-radius:12px;padding:14px 24px}.label{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px}.value{font-weight:700;color:var(--blue);margin-top:4px}.btn{display:inline-block;padding:14px 36px;border-radius:8px;font-weight:700;text-decoration:none}.btn-primary{background:var(--accent);color:white}.btn-outline{border:1px solid var(--accent);color:var(--accent)}section{padding:70px 24px;scroll-margin-top:90px}.container{max-width:1100px;margin:auto}.section-label{font-size:.75rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}.section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;color:var(--blue);margin-bottom:16px}.section-divider{width:48px;height:3px;background:var(--accent);margin-bottom:32px}.about-text p,.program-meta{line-height:1.8;margin-bottom:16px}.topics-grid,.chairs-grid,.submission-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}.topic-card,.person-card,.sub-card,.keynote-card{border:1px solid var(--border);border-radius:12px;padding:24px;line-height:1.6}.person-card{text-align:center;color:var(--text);text-decoration:none}.avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--blue));display:grid;place-items:center;color:white;font-weight:800;margin:0 auto 14px}.name,h3{color:var(--blue);font-weight:700}.org,.role{font-size:.9rem;color:var(--muted)}.people-section-title{margin:32px 0 20px}.committee-list{padding-left:24px}.committee-list li{margin-bottom:14px;line-height:1.6}.role{display:block}.keynote-card,.sub-card,.program-break{background:var(--light)}.keynote-card{margin:24px 0}.keynote-card h3{font-size:1.5rem}.program-session{margin:28px 0}.program-session h3{margin-bottom:8px}.program-table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:10px}.program-table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.5}.program-table th,.program-table td{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}.program-table th{background:var(--light);color:var(--blue)}.program-table td:first-child{white-space:nowrap}.program-table td:last-child{min-width:130px}.program-table tr:last-child td{border-bottom:0}.program-break{padding:12px 16px;border-radius:8px;margin:16px 0}.timeline{border-left:2px solid var(--border);padding-left:24px}.tl-item{margin-bottom:24px}.tl-date{color:var(--accent);font-size:.85rem}.tl-title{font-weight:700;color:var(--blue)}.sub-card ul{padding-left:20px;margin:12px 0 20px}footer{text-align:center;padding:40px 24px;border-top:1px solid var(--border);line-height:1.6}.footer-logo{font-weight:800;color:var(--blue)}@media(max-width:768px){nav{padding:12px 20px}.nav-links{gap:12px}section{padding:48px 16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+   .keynote-title{font-size:1.2rem;font-weight:700;color:var(--blue);line-height:1.5;margin:18px 0 14px}
+   .keynote-abstract{line-height:1.8;margin-top:8px}
+   .meeting-link{color:var(--accent);font-weight:600;text-decoration:none}
+   .meeting-link:hover{text-decoration:underline}
   </style>
  </head>
  <body>
@@ -143,7 +149,10 @@
      </p>
      <div class="keynote-card" id="keynote">
       <div class="section-label">
-       Keynote Announcement · 13:30–14:00
+       Keynote Announcement · 13:30–14:00 |
+       <a class="meeting-link" href="https://teams.microsoft.com/meet/256944877979654?p=f2lk3VtRW3mmp3Wicz" rel="noopener noreferrer" target="_blank">
+        Join Microsoft Teams Meeting ↗
+       </a>
       </div>
       <h3>
        John Halloran
@@ -151,13 +160,28 @@
       <p>
        Leidos
       </p>
+      <h4 class="keynote-title">
+       Agent Memory as Attack Surface, Agent Memory as Defense: Training-free alignment with guarantees you can audit
+      </h4>
+      <p>
+       <strong>
+        Abstract
+       </strong>
+      </p>
+      <p class="keynote-abstract">
+       As they continue to be widely adopted and deployed at scale, AI agents increasingly rely on memory systems, e.g., retrieval augmented generation, web search, or even persistent local files. However, such memory systems have become broad attack surfaces that are easily exploitable by bad actors. By simply manipulating web content, attackers are becoming increasingly capable of successful memory-based exploits (e.g., the Grok-Bankrbot attack, the Clinejection attack, etc.). Yet memory is also a defense: by storing benign and malicious behaviors in an agent's memory and recalling them during inference, we obtain training-free alignment with information-theoretic guarantees that hold for any agent memory system. Furthermore, memory can be inspected, versioned, and edited, thus offering the provenance and auditability that trustworthy AI pipelines need. In this talk, we will discuss how memory lies on both sides of the safety coin, for trust and provenance.
+      </p>
      </div>
      <div class="program-session">
       <h3>
        Session 1: In-Person Presentations
       </h3>
       <p class="program-meta">
-       14:00–14:45 | Session Chair: Anantaa Kotal
+       14:00–14:45 |
+       <a class="meeting-link" href="https://teams.microsoft.com/meet/256944877979654?p=f2lk3VtRW3mmp3Wicz" rel="noopener noreferrer" target="_blank">
+        Join Microsoft Teams Meeting ↗
+       </a>
+       | Session Chair: Anantaa Kotal
       </p>
       <div class="program-table-wrap">
        <table class="program-table">
@@ -229,7 +253,11 @@
        Session 2: In-Person Presentations
       </h3>
       <p class="program-meta">
-       14:55–15:40 | Session Chair: Prajit Das
+       14:55–15:40 |
+       <a class="meeting-link" href="https://teams.microsoft.com/meet/256944877979654?p=f2lk3VtRW3mmp3Wicz" rel="noopener noreferrer" target="_blank">
+        Join Microsoft Teams Meeting ↗
+       </a>
+       | Session Chair: Prajit Das
       </p>
       <div class="program-table-wrap">
        <table class="program-table">
@@ -301,7 +329,11 @@
        Session 3: Online Presentations
       </h3>
       <p class="program-meta">
-       15:50–16:50 | Session Chair: Aritran Piplai
+       15:50–16:50 |
+       <a class="meeting-link" href="https://teams.microsoft.com/meet/256944877979654?p=f2lk3VtRW3mmp3Wicz" rel="noopener noreferrer" target="_blank">
+        Join Microsoft Teams Meeting ↗
+       </a>
+       | Session Chair: Aritran Piplai
       </p>
       <div class="program-table-wrap">
        <table class="program-table">
@@ -393,7 +425,11 @@
        Session 4: Online Presentations — Track A
       </h3>
       <p class="program-meta">
-       17:00–18:15 | Session Chair: TBD
+       17:00–18:15 |
+       <a class="meeting-link" href="https://teams.microsoft.com/meet/256944877979654?p=f2lk3VtRW3mmp3Wicz" rel="noopener noreferrer" target="_blank">
+        Join Microsoft Teams Meeting ↗
+       </a>
+       | Session Chair: TBD
       </p>
       <div class="program-table-wrap">
        <table class="program-table">
@@ -490,7 +526,11 @@
        Session 5: Online Presentations — Track B
       </h3>
       <p class="program-meta">
-       17:00–18:15 | Session Chair: TBD
+       17:00–18:15 |
+       <a class="meeting-link" href="https://teams.microsoft.com/meet/2665597591071597?p=GNkDyldQ4f1EV5e4oc" rel="noopener noreferrer" target="_blank">
+        Join Microsoft Teams Meeting ↗
+       </a>
+       | Session Chair: TBD
       </p>
       <div class="program-table-wrap">
        <table class="program-table">
